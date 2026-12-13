@@ -76,10 +76,6 @@ const techBadges: TechBadge[] = [
       iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
     },
     {
-      name: "OracleDB",
-      iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg",
-    },
-    {
       name: "SQL",
       iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqldeveloper/sqldeveloper-original.svg",
     },
