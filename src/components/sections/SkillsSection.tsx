@@ -17,9 +17,12 @@ export const SkillsSection = () => {
     { name: "JavaScript", level: "Avançado", percentage: 95 },
     { name: "TypeScript", level: "Avançado", percentage: 90 },
     { name: "React", level: "Avançado", percentage: 92 },
+    { name: "Next.js", level: "Avançado", percentage: 88 },
     { name: "Tailwind CSS", level: "Avançado", percentage: 95 },
     { name: "PrimeReact", level: "Avançado", percentage: 88 },
     { name: "Context API", level: "Avançado", percentage: 90 },
+    { name: "GraphQL", level: "Intermediário", percentage: 80 },
+    { name: "Three.js", level: "Intermediário", percentage: 75 },
     { name: "Git", level: "Avançado", percentage: 85 },
   ]
 
@@ -31,10 +34,14 @@ export const SkillsSection = () => {
     { name: "PHP", level: "Básico", percentage: 35 },
   ]
 
-  const techBadges: TechBadge[] = [
+const techBadges: TechBadge[] = [
     {
       name: "React",
       iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+    },
+    {
+      name: "Next.js",
+      iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
     },
     {
       name: "TypeScript",
@@ -47,6 +54,14 @@ export const SkillsSection = () => {
     {
       name: "Tailwind CSS",
       iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg",
+    },
+    {
+      name: "Three.js",
+      iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg",
+    },
+    {
+      name: "GraphQL",
+      iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg",
     },
     {
       name: "NestJS",
