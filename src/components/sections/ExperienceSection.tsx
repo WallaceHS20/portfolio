@@ -38,7 +38,7 @@ export const ExperienceSection = () => {
         "Atuação em equipes utilizando metodologias ágeis, especialmente Scrum.",
         "Participação ativa em discussões técnicas, contribuindo com opiniões sobre arquitetura, tecnologias, stacks e melhorias das soluções.",
       ],
-      logo: "https://media.licdn.com/dms/image/v2/C4E0BAQGXof1NaeqFlA/company-logo_100_100/company-logo_100_100/0/1630590571756?e=1792022400&v=beta&t=ypd9EAE1rh6gf0BH0bX83SL_sZ6VigtqtlIRw3BxkpE",
+      logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSyn37UhPkjggc5QLjz2fYV2lJ4Iu-xBLues-MD2wEajPU8WlA47YAGy8m&s=10",
     },
     {
       company: "Tecsus - SJC",
