@@ -15,6 +15,25 @@ interface Project {
 
 const projects: Project[] = [
   {
+    id: 7,
+    title: "NEXUS Store",
+    company: "Projeto Pessoal",
+    category: "E-commerce & Full Stack",
+    description:
+      "Plataforma de e-commerce desenvolvida com Next.js, contemplando catálogo de produtos, gerenciamento global de carrinho, integração com Stripe em ambiente de testes e fluxo de checkout. Projeto com foco em arquitetura moderna, renderização híbrida, organização de componentes e experiência do usuário.",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Stripe",
+      "Context API",
+    ],
+    image: "https://static.cdnlogo.com/logos/n/91/next-js_800.png",
+    logo: "https://static.cdnlogo.com/logos/n/91/next-js_800.png",
+    link: "https://nexus-store-flax-psi.vercel.app",
+  },
+  {
     id: 1,
     title: "Sonora — Landing Page com GSAP",
     company: "Projeto Pessoal",
