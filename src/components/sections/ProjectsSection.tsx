@@ -43,7 +43,7 @@ const projects: Project[] = [
     technologies: ["React", "TypeScript", "GSAP", "Tailwind CSS", "Vite"],
     image:
       "https://www.technicalmickey.com/wp-content/uploads/2025/10/GSAP.webp",
-    logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJ8e12cUwWMRDYhuPuajKbSCbZhaWcNQv5GfvuAH7v5FOuVEY_h65QYyA&s=10",
+    logo: "https://dkrn4sk0rn31v.cloudfront.net/uploads/2017/11/06145813/react-16.jpg",
     link: "https://wallacehs20.github.io/GSAP-HEADPHONE/",
   },
   {
@@ -69,7 +69,7 @@ const projects: Project[] = [
     technologies: ["React", "TypeScript", "CSS", "Refatoração"],
     image:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn779S3wAOcamEGs8G6OEQ0I9cLkCr1lHEWBQ0ahQwBPAnPLnAv0sPO_gd&s=10",
-    logo: "https://media.licdn.com/dms/image/v2/C4E0BAQGXof1NaeqFlA/company-logo_100_100/company-logo_100_100/0/1630590571756?e=1792022400&v=beta&t=ypd9EAE1rh6gf0BH0bX83SL_sZ6VigtqtlIRw3BxkpE",
+    logo: "https://dkrn4sk0rn31v.cloudfront.net/uploads/2017/11/06145813/react-16.jpg",
     link: "https://portalre.santacasasaudesjc.tec.br/login",
   },
   {
